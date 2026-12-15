@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 Xiao Wang is 4th-year PhD student from the [Harbin Institute of Technology, Shenzhen](https://www.hitsz.edu.cn/index.html). His research interests include Multi-modal Large Language Models, Video Understanding, and Video Generation. 
-He has interned at JD, Huawei, Kuaishou, and Tencent, where he closely integrated research with real-world applications, and has published many top-tier international conference papers and journal articles in his research area.
+He has interned at Kuaishou and Tencent, where he closely integrated research with real-world applications, and has published many top-tier international conference papers and journal articles in his research area.
 
 
 # Education
